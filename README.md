@@ -25,11 +25,8 @@ Files with later timestamps (2025) were used in the evaluation phase.
 
 The notebook איחוד הנתונים החדשים.ipynb was used to combine and preprocess the data, and the same logic was used for both phases.
 
-File Structure
+# File Structure
 
-File Name
-
-# Description
 
 הכנת הנתונים ובדיקה ראשונית של .ipynb
 
